@@ -1,0 +1,16 @@
+# Configuração com credenciais reais — cada ambiente tem a sua própria,
+# nunca deve ir para o repositório. Use config.example.php como modelo.
+config.php
+
+# Arquivos de log e diagnóstico que não devem ser publicados
+error_log
+*.log
+teste_db.php
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
